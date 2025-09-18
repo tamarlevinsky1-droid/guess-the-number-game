@@ -24,6 +24,7 @@ public class Main {
         }
     }
 
+    //split the gueesed number into single characters
     public static void split(int guess) {
         unitGuess = guess % 10;
         tensGuess = (guess % 100) / 10;
